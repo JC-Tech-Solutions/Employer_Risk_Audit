@@ -1,5 +1,7 @@
 # Employer Risk Audit
 
+![Employer Risk Audit: Make informed career decisions](./images/employer-risk-audit-banner.png)
+
 An evidence-focused AI prompt for evaluating a job opportunity before investing time in an application.
 
 The prompt asks an AI assistant to check for potential knockout requirements, compare a resume with a job description, examine employer reputation and compensation, and suggest questions for the hiring team.
